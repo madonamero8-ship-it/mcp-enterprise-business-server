@@ -1,0 +1,43 @@
+{
+  "name": "mcp-enterprise-business-server",
+  "version": "1.0.0",
+  "description": "Production Model Context Protocol (MCP) Server Suite — Secure Read-Only SQL, CSV/Excel Profiler, Knowledge Search & Webhook Automation for Claude, ChatGPT & Cursor",
+  "type": "module",
+  "main": "./dist/server.js",
+  "bin": {
+    "mcp-enterprise-business-server": "./dist/server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "dev": "node src/server.ts",
+    "test": "npm run build && node --test tests/mcp.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "enterprise-ai",
+    "typescript",
+    "claude-desktop",
+    "cursor",
+    "learn-ai-academy",
+    "n8n",
+    "arabic-search"
+  ],
+  "author": "Eng. Ibrahim Elghazaly — AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy <https://tantajobs.com>",
+  "license": "MIT",
+  "homepage": "https://tantajobs.com/services",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madonamero8-ship-it/mcp-enterprise-business-server.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,9 @@
+order_id,order_date,branch,category,quantity,revenue_egp,channel,notes
+1001,2026-01-12,فرع القاهرة,Cooling,3,73500,Showroom,"Installed next day, VIP client"
+1002,2026-01-18,فرع طنطا,Home Entertainment,2,43800,Online,"Paid via card"
+1003,2026-02-04,فرع القاهرة,Kitchen Appliances,1,31200,WhatsApp,"Converted via AI CRM"
+1004,2026-02-15,فرع الإسكندرية,Laundry,4,75000,B2B,"Corporate order"
+1005,2026-03-02,فرع الرياض,Cooling,5,122500,B2B,"Bulk GCC delivery"
+1006,2026-03-19,فرع طنطا,Kitchen Appliances,2,62400,Showroom,N/A
+1007,2026-03-22,فرع القاهرة,Cooling,1,24500,Online,"Repeat customer"
+1008,2026-03-28,فرع الإسكندرية,Home Entertainment,25,547500,B2B,"Hotel bulk contract outlier"

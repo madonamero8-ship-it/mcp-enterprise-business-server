@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "enterprise-business-suite": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/mcp-enterprise-business-server/dist/server.js"
+      ],
+      "env": {
+        "MCP_SQLITE_DB_PATH": "/ABSOLUTE/PATH/TO/mcp-enterprise-business-server/data/enterprise_demo.sqlite",
+        "MCP_SQL_MAX_ROWS": "100",
+        "MCP_KNOWLEDGE_DIR": "/ABSOLUTE/PATH/TO/mcp-enterprise-business-server/data/knowledge",
+        "MCP_DATA_DIR": "/ABSOLUTE/PATH/TO/mcp-enterprise-business-server/data",
+        "MCP_WEBHOOK_ALLOWLIST": "hooks.n8n.cloud,automation.tantajobs.com",
+        "MCP_WEBHOOK_SECRET": "replace-with-your-hmac-secret",
+        "MCP_ALLOW_LIVE_WEBHOOKS": "false"
+      }
+    }
+  }
+}
