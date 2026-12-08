@@ -7,6 +7,15 @@
   "bin": {
     "mcp-enterprise-business-server": "./dist/server.js"
   },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "claude_desktop_config.example.json",
+    "data/knowledge",
+    "data/samples"
+  ],
   "engines": {
     "node": ">=22.5.0"
   },
@@ -15,13 +24,20 @@
     "start": "node dist/server.js",
     "dev": "node src/server.ts",
     "test": "npm run build && node --test tests/mcp.test.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
   },
   "keywords": [
     "mcp",
     "model-context-protocol",
+    "mcp-server",
     "ai-agents",
+    "agent-skills",
+    "skill-md",
     "enterprise-ai",
+    "sqlite",
+    "csv-profiler",
+    "webhooks",
     "typescript",
     "claude-desktop",
     "cursor",
@@ -29,12 +45,15 @@
     "n8n",
     "arabic-search"
   ],
-  "author": "Eng. Ibrahim Elghazaly — AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy <https://tantajobs.com>",
+  "author": "Ibrahim Elghazaly (AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy) <https://tantajobs.com>",
   "license": "MIT",
-  "homepage": "https://tantajobs.com/services",
+  "homepage": "https://tantajobs.com/projects",
+  "bugs": {
+    "url": "https://github.com/madonamero8-ship-it/mcp-enterprise-business-server/issues"
+  },
   "repository": {
     "type": "git",
-    "url": "https://github.com/madonamero8-ship-it/mcp-enterprise-business-server.git"
+    "url": "git+https://github.com/madonamero8-ship-it/mcp-enterprise-business-server.git"
   },
   "devDependencies": {
     "@types/node": "^22.15.0",

@@ -155,6 +155,7 @@ mcp-enterprise-business-server/
 ├── tests/
 │   └── mcp.test.mjs                # Automated node:test suite (unit + live stdio roundtrip)
 ├── claude_desktop_config.example.json
+├── SKILL.md                        # Standard AI Agent Skill spec (Claude Code / Cursor / Codex / Agensi.io)
 ├── Dockerfile
 ├── .env.example
 └── tsconfig.json
@@ -162,14 +163,30 @@ mcp-enterprise-business-server/
 
 ---
 
+## 🤖 Use as an AI Agent Skill (`SKILL.md`)
+
+In addition to direct MCP client registration, this repository includes a standard [`SKILL.md`](SKILL.md) definition compatible with **Claude Code**, **Cursor**, **OpenAI Codex**, **Antigravity**, and **Agensi.io**.
+
+```bash
+# Install as a local AI Agent Skill
+git clone https://github.com/madonamero8-ship-it/mcp-enterprise-business-server.git \
+  ~/.claude/skills/mcp-enterprise-business-server
+```
+
+Agents reading [`SKILL.md`](SKILL.md) receive exact JSON-RPC 2.0 tool schemas (`query_readonly_sql`, `profile_csv_dataset`, `search_knowledge_base`, `dispatch_webhook`), environment variable mappings, and built-in read-only SQL / SSRF / HMAC security guardrails.
+
+---
+
 ## 👨‍🏫 About the Author & Learn AI Academy
 
-**Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي)**  
+**Ibrahim Elghazaly (م. إبراهيم الغزالي)**  
 **AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy**
 
 Looking to deploy secure **MCP servers, private Arabic RAG systems, WhatsApp AI CRM agents, or n8n enterprise automation** for your organization — or upskill your team through live practical Arabic workshops?
 
 - 🌐 **Official Website**: https://tantajobs.com
+- 🧩 **Projects Portfolio**: https://tantajobs.com/projects
+- 📺 **YouTube (Learn AI Academy Arabic)**: https://www.youtube.com/@LearnAIAcademyAr
 - 🏢 **Done-For-You Enterprise AI Services**: https://tantajobs.com/services
 - 🎓 **Live Online AI Workshops**: https://tantajobs.com/workshops
 - 💬 **International WhatsApp**: [+20 109 803 0332](https://wa.me/201098030332)
