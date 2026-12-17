@@ -8,6 +8,8 @@
 [![Zero Runtime Deps](https://img.shields.io/badge/Runtime%20Dependencies-Zero-brightgreen.svg)](#architecture)
 [![Learn AI Academy](https://img.shields.io/badge/Learn%20AI%20Academy-tantajobs.com-FF6B00)](https://tantajobs.com/services)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-madonamero8-ship-it-mcp-enterprise-business-server-ac4cf603/badge.svg)](https://www.tensorblock.co/mcp/servers/github-madonamero8-ship-it-mcp-enterprise-business-server-ac4cf603)
+
 > **Built & Maintained by Eng. Ibrahim Elghazaly (م. إبراهيم الغزالي)**  
 > **AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy**  
 > 🌐 [tantajobs.com](https://tantajobs.com) · 🏢 [Enterprise AI Services](https://tantajobs.com/services) · 🎓 [Live Workshops](https://tantajobs.com/workshops) · 💬 [WhatsApp: +20 109 803 0332](https://wa.me/201098030332)
